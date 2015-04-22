@@ -1,0 +1,198 @@
+This is a response to a simple route (just a line)
+
+**QUERY:**
+http://open.mapquestapi.com/directions/v2/route?key=Fmjtd%7Cluu82qurnq%2Can%3Do5-94ta1f&callback=renderAdvancedNarrative&outFormat=json&routeType=fastest&timeType=1&enhancedNarrative=false&shapeFormat=raw&generalize=0&locale=en_US&unit=m&from=-32.947443,-60.630304&to=-32.947048,-60.631699&drivingStyle=2&highwayEfficiency=21.0
+
+
+**RESPONSE:**
+{
+	"route":{
+		"hasTollRoad":false,
+		"computedWaypoints":[],
+		"fuelUsed":0,
+		"shape":{
+			"maneuverIndexes":[0,2],
+			"shapePoints":[	-32.947406,-60.630294,
+							-32.947383,-60.630378,
+							-32.947071,-60.631702],
+			"legIndexes":[0,3]
+		},
+		"hasUnpaved":false,
+		"hasHighway":false,
+		"realTime":-1,
+		"boundingBox":{
+			"ul":{
+				"lng":-60.631702,
+				"lat":-32.947071
+			},
+			"lr":{
+				"lng":-60.630294,
+				"lat":-32.947406
+			}
+		},
+		"distance":0.085,
+		"time":13,
+		"locationSequence":[0,1],
+		"hasSeasonalClosure":false,
+		"sessionId":"55378b74-01d5-0004-02b7-7f19-00163ec01eda",
+		"locations":[{
+			"latLng":{
+				"lng":-60.630304,
+				"lat":-32.947443
+			},
+			"adminArea4":"Municipio de Rosario",
+			"adminArea5Type":"City",
+			"adminArea4Type":"County",
+			"adminArea5":"Rosario",
+			"street":"Santa Fe 581",
+			"adminArea1":"AR",
+			"adminArea3":"Santa Fe",
+			"type":"s",
+			"displayLatLng":{
+				"lng":-60.630304,
+				"lat":-32.947443
+			},
+			"linkId":49291517,
+			"postalCode":"S2000ATC",
+			"sideOfStreet":"N",
+			"dragPoint":false,
+			"adminArea1Type":"Country",
+			"geocodeQuality":"ADDRESS",
+			"geocodeQualityCode":"L1AAA",
+			"adminArea3Type":"State"
+		},{
+			"latLng":{
+				"lng":-60.631699,
+				"lat":-32.947048
+			},
+			"adminArea4":"Municipio de Rosario",
+			"adminArea5Type":"City",
+			"adminArea4Type":"County",
+			"adminArea5":"Rosario",
+			"street":"Santa Fe 581",
+			"adminArea1":"AR",
+			"adminArea3":"Santa Fe",
+			"type":"s",
+			"displayLatLng":{
+				"lng":-60.631699,
+				"lat":-32.947048
+			},
+			"linkId":49315878,
+			"postalCode":"S2000",
+			"sideOfStreet":"N",
+			"dragPoint":false,
+			"adminArea1Type":"Country",
+			"geocodeQuality":"ADDRESS",
+			"geocodeQualityCode":"L1AAA",
+			"adminArea3Type":"State"
+		}],
+		"hasCountryCross":false,
+		"legs":[{
+			"hasTollRoad":false,
+			"index":0,
+			"roadGradeStrategy":[[]],
+			"hasHighway":false,
+			"hasUnpaved":false,
+			"distance":0.085,
+			"time":13,
+			"origIndex":-1,
+			"hasSeasonalClosure":false,
+			"origNarrative":"",
+			"hasCountryCross":false,
+			"formattedTime":"00:00:13",
+			"destNarrative":"",
+			"destIndex":-1,
+			"maneuvers":[{
+				"signs":[],
+				"index":0,
+				"maneuverNotes":[],
+				"direction":7,
+				"narrative":"Start out going west on Santa Fe.",
+				"iconUrl":"http://content.mapquest.com/mqsite/turnsigns/icon-dirs-start_sm.gif",
+				"distance":0.085,
+				"time":13,
+				"linkIds":[],
+				"streets":["Santa Fe"],
+				"attributes":0,
+				"transportMode":"AUTO",
+				"formattedTime":"00:00:13",
+				"directionName":"West",
+				"mapUrl":"http://open.mapquestapi.com/staticmap/v4/getmap?key=Fmjtd|luu82qurnq,an=o5-94ta1f&type=map&size=225,160&pois=purple-1,-32.947406,-60.630294,0,0|purple-2,-32.947071,-60.631702,0,0|&center=-32.9472385,-60.630998&zoom=15&rand=-105775227&session=55378b74-01d5-0004-02b7-7f19-00163ec01eda",
+				"startPoint":{
+					"lng":-60.630294,
+					"lat":-32.947406
+				},
+				"turnType":0
+			},{
+				"signs":[],
+				"index":1,
+				"maneuverNotes":[],
+				"direction":0,
+				"narrative":"SANTA FE 581.",
+				"iconUrl":"http://content.mapquest.com/mqsite/turnsigns/icon-dirs-end_sm.gif",
+				"distance":0,
+				"time":0,
+				"linkIds":[],
+				"streets":[],
+				"attributes":0,
+				"transportMode":"AUTO",
+				"formattedTime":"00:00:00",
+				"directionName":"",
+				"startPoint":{
+					"lng":-60.631702,
+					"lat":-32.947071
+				},
+				"turnType":-1
+			}],
+			"hasFerry":false
+		}],
+		"formattedTime":"00:00:13",
+		"routeError":{
+			"message":"",
+			"errorCode":-400
+		},
+		"options":{
+			"mustAvoidLinkIds":[],
+			"drivingStyle":2,
+			"countryBoundaryDisplay":true,
+			"generalize":0,
+			"narrativeType":"text",
+			"locale":"en_US",
+			"avoidTimedConditions":false,
+			"destinationManeuverDisplay":true,
+			"enhancedNarrative":false,
+			"filterZoneFactor":-1,
+			"timeType":1,
+			"maxWalkingDistance":-1,
+			"routeType":"FASTEST",
+			"transferPenalty":-1,
+			"stateBoundaryDisplay":true,
+			"walkingSpeed":-1,
+			"maxLinkId":0,
+			"arteryWeights":[],
+			"tryAvoidLinkIds":[],
+			"unit":"M",
+			"routeNumber":0,
+			"shapeFormat":"raw",
+			"maneuverPenalty":-1,
+			"useTraffic":false,
+			"returnLinkDirections":false,
+			"avoidTripIds":[],
+			"manmaps":"true",
+			"highwayEfficiency":21,
+			"sideOfStreetDisplay":true,
+			"cyclingRoadFactor":1,
+			"urbanAvoidFactor":-1
+		},
+		"hasFerry":false
+	},
+	"info":{
+		"copyright":{
+			"text":"© 2015 MapQuest, Inc.",
+			"imageUrl":"http://api.mqcdn.com/res/mqlogo.gif",
+			"imageAltText":"© 2015 MapQuest, Inc."
+		},
+		"statuscode":0,
+		"messages":[]
+	}
+};
