@@ -5,8 +5,6 @@ This is just part of the response to a route with only one turn. The important h
 http://open.mapquestapi.com/directions/v2/route?key=Fmjtd%7Cluu82qurnq%2Can%3Do5-94ta1f&callback=renderAdvancedNarrative&outFormat=json&routeType=fastest&timeType=1&enhancedNarrative=false&shapeFormat=raw&generalize=0&locale=en_US&unit=m&from=-32.947443,-60.630304&to=-32.945859,-60.632354&drivingStyle=2&highwayEfficiency=21.0
 
 
-![](http://open.mapquestapi.com/staticmap/v4/getmap?key=Fmjtd|luu82qurnq,an=o5-94ta1f&type=map&size=225,160&pois=purple-2,-32.946861,-60.632579,0,0|purple-3,-32.945884,-60.632273999999995,0,0|&center=-32.946372499999995,-60.632426499999994&zoom=13&rand=888169394&session=553794c8-02df-000e-02b7-0c95-00163e240e94)
-
 **PARTIAL RESPONSE:**
 ´´´json
 {
