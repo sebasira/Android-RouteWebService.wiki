@@ -3,6 +3,7 @@ This is a response to a simple route (just a line)
 **QUERY:**
 http://open.mapquestapi.com/directions/v2/route?key=Fmjtd%7Cluu82qurnq%2Can%3Do5-94ta1f&callback=renderAdvancedNarrative&outFormat=json&routeType=fastest&timeType=1&enhancedNarrative=false&shapeFormat=raw&generalize=0&locale=en_US&unit=m&from=-32.947443,-60.630304&to=-32.947048,-60.631699&drivingStyle=2&highwayEfficiency=21.0
 
+![](http://open.mapquestapi.com/staticmap/v4/getmap?key=Fmjtd|luu82qurnq,an=o5-94ta1f&type=map&size=225,160&pois=purple-1,-32.947406,-60.630294,0,0|purple-2,-32.947071,-60.631702,0,0|&center=-32.9472385,-60.630998&zoom=15&rand=-105775227&session=55378b74-01d5-0004-02b7-7f19-00163ec01eda)
 
 **RESPONSE:**
 ```json
